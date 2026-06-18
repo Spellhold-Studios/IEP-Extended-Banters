@@ -14,7 +14,6 @@ Baldur's Gate Trilogy and EET<h3>
 
 
 **Authors:** Multiple  
-**Mod Website:** <a href="http://www.spellholdstudios.net/ie/npciep">Spellhold Studios</a>  
 **Mod Forum:** <a href="http://www.shsforums.net/forum/530-iep-extended-banters/">IEP Expanded Banters</a>
 
 
@@ -28,7 +27,7 @@ Baldur's Gate Trilogy and EET<h3>
 
 ## 
 
-:page_facing_up: [Read the mod's readme](https://spellholdstudios.github.io/readmes/iepbanters-readme-english.html) | [Français](https://spellholdstudios.github.io/readmes/iepbanters-readme-french.html) | [Deutsch](https://spellholdstudios.github.io/readmes/iepbanters-readme-german.html)
+:page_facing_up: [Read the mod's readme](https://spellholdstudios.github.io/readmes/iepbanters-readme-english.html) | [FranÃ§ais](https://spellholdstudios.github.io/readmes/iepbanters-readme-french.html) | [Deutsch](https://spellholdstudios.github.io/readmes/iepbanters-readme-german.html)
 
 :inbox_tray: [Download the mod at Spellhold Studios](http://www.shsforums.net/files/file/558-iep-extended-banters)<br>
 
@@ -48,7 +47,7 @@ The goal of this mod is to ensure that each Bioware NPC gets their fair share of
 
 We hope you enjoy this mod as much as we have enjoyed making it!
 
-Visit the <a href="http://www.spellholdstudios.net/ie/iepbanters">website</a> or <a href="http://www.shsforums.net/forum/530-iep-extended-banters/">forum</a> for all the latest updates.
+Visit the <a href="http://www.shsforums.net/forum/530-iep-extended-banters/">forum</a> for all the latest updates.
 
 
 <hr>
@@ -240,7 +239,7 @@ The installer includes the following components. The number of each is the compo
 
 #### Special Acknowledgements to:
 
-- <a href="http://www.spellholdstudios.net/">Spellhold Studios</a> team for hosting the mod (<a href="http://www.shsforums.net">Forums</a>).
+- <a href="https://www.shsforums.net/">Spellhold Studios</a> team for hosting the mod.
 - Thanks to Ascension64 for helping with BGT compatibility!
 - German translation: Toran.
 - French translation: Isaya.
