@@ -200,7 +200,7 @@ Range("Minsc",30)
 !StateCheck("Aerie",CD_STATE_NOTVALID)
 CombatCounter(0)
 Global("I#B_MinscAerie","GLOBAL",0)
-Global("BMinsc4","GLOBAL",1)~ THEN BAERIE I#B_MinscAerie_1
+Global("BMinsc4","LOCALS",1)~ THEN BAERIE I#B_MinscAerie_1
 @60 
 DO ~SetGlobal("I#B_MinscAerie","GLOBAL",1)~
 == BMINSC @61
