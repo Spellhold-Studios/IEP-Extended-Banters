@@ -268,6 +268,23 @@ The installer includes the following components. The number of each is the compo
 
 ## <a name="versions" id="versions"></a>Version History
 
+##### Version 5.10 (unreleased)
+
+- Fixed garbled Spanish text on the Enhanced Editions (reported by OmegaZeroXIII).
+- Restored the four linked Minsc and Aerie banters, starting with their talk about Dynaheir.
+- Restored the Imoen and Aerie, Imoen and Viconia, and Korgan and Viconia banters that could never start or finish.
+- Corrected three lines in the German translation (thanks Ychap).
+- Corrected typos in the Chinese translation (thanks yoshimo0417).
+- The English readme now opens for languages without their own readme.
+
+## 
+
+##### Version 5.9 &nbsp;(September 30, 2022)
+
+- Removed automated deinstallation of other Banter Accelerators and added checks instead.
+
+## 
+
 ##### Version 5.8 &nbsp;(July 18, 2021)
 
 - Added dynamic install order syntax and global `LABELS` to support AL|EN's "Project Infinity".

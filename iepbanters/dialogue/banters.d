@@ -200,7 +200,7 @@ Range("Minsc",30)
 !StateCheck("Aerie",CD_STATE_NOTVALID)
 CombatCounter(0)
 Global("I#B_MinscAerie","GLOBAL",0)
-Global("BMinsc4","GLOBAL",1)~ THEN BAERIE I#B_MinscAerie_1
+Global("BMinsc4","LOCALS",1)~ THEN BAERIE I#B_MinscAerie_1
 @60 
 DO ~SetGlobal("I#B_MinscAerie","GLOBAL",1)~
 == BMINSC @61
@@ -523,7 +523,7 @@ See("Aerie")
 !StateCheck("Aerie",CD_STATE_NOTVALID)
 !StateCheck("Imoen2",CD_STATE_NOTVALID)
 CombatCounter(0)
-Global("I#B_ImoenAerie","GLOBAL",2)~ THEN BIMOEN2 I#B_ImoenAerie_3
+Global("I#B_ImoenAerie","GLOBAL",0)~ THEN BIMOEN2 I#B_ImoenAerie_3
 @483 
 DO ~IncrementGlobal("I#B_ImoenAerie","GLOBAL",1)~
 == BAERIE @484
@@ -586,9 +586,9 @@ See("Viconia")
 !StateCheck("Viconia",CD_STATE_NOTVALID)
 !StateCheck("Imoen2",CD_STATE_NOTVALID)
 CombatCounter(0)
-Global("I#B_ImoenViconia","GLOBAL",2)~ THEN BIMOEN2 I#B_ImoenViconia_2
+Global("I#B_ImoenViconia","GLOBAL",1)~ THEN BIMOEN2 I#B_ImoenViconia_2
 @139 
-DO ~SetGlobal("I#B_ImoenViconia","GLOBAL",3)~
+DO ~SetGlobal("I#B_ImoenViconia","GLOBAL",2)~
 == BVICONI @140
 == BIMOEN2 @141
 == BVICONI @142
@@ -603,9 +603,9 @@ See("Viconia")
 !StateCheck("Viconia",CD_STATE_NOTVALID)
 !StateCheck("Imoen2",CD_STATE_NOTVALID)
 CombatCounter(0)
-Global("I#B_ImoenViconia","GLOBAL",3)~ THEN BIMOEN2 I#B_ImoenViconia_3
+Global("I#B_ImoenViconia","GLOBAL",2)~ THEN BIMOEN2 I#B_ImoenViconia_3
 @145 
-DO ~SetGlobal("I#B_ImoenViconia","GLOBAL",4)~
+DO ~SetGlobal("I#B_ImoenViconia","GLOBAL",3)~
 == BVICONI @146
 == BIMOEN2 @147
 == BVICONI @148
@@ -1609,7 +1609,7 @@ See("Korgan")
 !StateCheck("Korgan",CD_STATE_NOTVALID)
 !StateCheck("Viconia",CD_STATE_NOTVALID)
 CombatCounter(0)
-Global("I#B_KorganViconia","GLOBAL",1)~ THEN BVICONI I#B_KorganViconia_2
+Global("I#B_KorganViconia","GLOBAL",0)~ THEN BVICONI I#B_KorganViconia_2
 @429 
 DO ~SetGlobal("I#B_KorganViconia","GLOBAL",2)~
 == BKORGAN @430
